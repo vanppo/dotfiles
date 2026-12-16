@@ -1,0 +1,11 @@
+*
+!.gitattributes
+!.gitignore
+!commands/
+!commands/**
+!skills/
+!skills/**
+!COMMANDMENTS.md
+!CONSTITUTION.md
+!cli.json
+!opencode.json

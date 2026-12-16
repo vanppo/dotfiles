@@ -1,0 +1,2 @@
+isyncrc filter=git-crypt diff=git-crypt
+pizauth.conf filter=git-crypt diff=git-crypt
